@@ -11,5 +11,6 @@ body_mass_g,
 island
 species
 
+**Values used **
 For this data analysis, we will use only three variables: body_mass_g, island, and species to determine whether differences among the penguins are related to the island they live on. 
 
