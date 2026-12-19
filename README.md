@@ -6,7 +6,7 @@ The main objective of this assignment is to find out whether the average body ma
 
 The MA719 Programming for Data Scientists lab penguin CSV supplied by the University of Essex lecturer on Moodle (the original 140-row file
 
-First, we will use the pandas library to review the dataset and clean unnecessary data for this simple analysis. Removing observations with missing values in relevant columns, which are
+First, we will use the pandas library to review the dataset and clean unnecessary data for this simple analysis. Removing observations with missing values in relevant columns, which are,
 body_mass_g, 
 island
 species
