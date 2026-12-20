@@ -22,7 +22,12 @@ After data cleaning, 137 observations remain.
 2. island
 3. species
 
-#**Values used**
+# Project Files
 
-For this data analysis, we will use only three variables: body_mass_g, island, and species to determine whether differences among the penguins are related to the island they live on. 
-
+| File | Description |
+| --- | --- |
+| MA719_Penguin_Island_Analysis.ipynb | Data analysis and visualisation |
+| penguins.csv | Original dataset |
+| functions.py | Custom Python functions |
+| test_penguins.py | Three pytest tests |
+| README.md | Project overview |
